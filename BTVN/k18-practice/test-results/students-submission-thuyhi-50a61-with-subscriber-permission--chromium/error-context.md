@@ -1,0 +1,399 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: students-submission/thuyhien1309/lesson-08/account.spec.ts >> AUTH-Authentication >> ACC_002:Create account with subscriber permission 
+- Location: tests/students-submission/thuyhien1309/lesson-08/account.spec.ts:139:9
+
+# Error details
+
+```
+Test timeout of 120000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Main menu":
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#wpbody-content"
+    - link "Skip to toolbar" [ref=e4] [cursor=pointer]:
+      - /url: "#wp-toolbar"
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: index.php
+          - generic [ref=e10]: 
+          - generic [ref=e11]: Dashboard
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Home" [ref=e14] [cursor=pointer]:
+              - /url: index.php
+          - listitem [ref=e15]:
+            - link "Updates 3" [ref=e16] [cursor=pointer]:
+              - /url: update-core.php
+              - text: Updates
+              - generic [ref=e17]: "3"
+      - listitem [ref=e18]
+      - listitem [ref=e20]:
+        - link "Posts" [ref=e21] [cursor=pointer]:
+          - /url: edit.php
+          - generic [ref=e22]: 
+          - generic [ref=e23]: Posts
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - link "All Posts" [ref=e26] [cursor=pointer]:
+              - /url: edit.php
+          - listitem [ref=e27]:
+            - link "Add Post" [ref=e28] [cursor=pointer]:
+              - /url: post-new.php
+          - listitem [ref=e29]:
+            - link "Categories" [ref=e30] [cursor=pointer]:
+              - /url: edit-tags.php?taxonomy=category
+          - listitem [ref=e31]:
+            - link "Tags" [ref=e32] [cursor=pointer]:
+              - /url: edit-tags.php?taxonomy=post_tag
+      - listitem [ref=e33]:
+        - link "Media" [ref=e34] [cursor=pointer]:
+          - /url: upload.php
+          - generic [ref=e35]: 
+          - generic [ref=e36]: Media
+        - list [ref=e37]:
+          - listitem [ref=e38]:
+            - link "Library" [ref=e39] [cursor=pointer]:
+              - /url: upload.php
+          - listitem [ref=e40]:
+            - link "Add Media File" [ref=e41] [cursor=pointer]:
+              - /url: media-new.php
+      - listitem [ref=e42]:
+        - link "Pages" [ref=e43] [cursor=pointer]:
+          - /url: edit.php?post_type=page
+          - generic [ref=e44]: 
+          - generic [ref=e45]: Pages
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - link "All Pages" [ref=e48] [cursor=pointer]:
+              - /url: edit.php?post_type=page
+          - listitem [ref=e49]:
+            - link "Add Page" [ref=e50] [cursor=pointer]:
+              - /url: post-new.php?post_type=page
+      - listitem [ref=e51]:
+        - link "Comments" [ref=e52] [cursor=pointer]:
+          - /url: edit-comments.php
+          - generic [ref=e53]: 
+          - generic [ref=e54]: Comments
+      - listitem [ref=e55]
+      - listitem [ref=e57]:
+        - link "Appearance" [ref=e58] [cursor=pointer]:
+          - /url: themes.php
+          - generic [ref=e59]: 
+          - generic [ref=e60]: Appearance
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "Themes 1" [ref=e63] [cursor=pointer]:
+              - /url: themes.php
+              - text: Themes
+              - generic [ref=e64]: "1"
+          - listitem [ref=e65]:
+            - link "Patterns" [ref=e66] [cursor=pointer]:
+              - /url: site-editor.php?p=/pattern
+          - listitem [ref=e67]:
+            - link "Customize" [ref=e68] [cursor=pointer]:
+              - /url: customize.php?return=%2Fwp-admin%2Fusers.php%3Fs%3DK101_thuyhien_sub_1784738135584_1%26action%3D-1%26new_role%26paged%3D1%26action2%3D-1%26new_role2
+          - listitem [ref=e69]:
+            - link "Widgets" [ref=e70] [cursor=pointer]:
+              - /url: widgets.php
+          - listitem [ref=e71]:
+            - link "Fonts" [ref=e72] [cursor=pointer]:
+              - /url: font-library.php
+          - listitem [ref=e73]:
+            - link "Menus" [ref=e74] [cursor=pointer]:
+              - /url: nav-menus.php
+          - listitem [ref=e75]:
+            - link "Theme File Editor" [ref=e76] [cursor=pointer]:
+              - /url: theme-editor.php
+      - listitem [ref=e77]:
+        - link "Plugins 2" [ref=e78] [cursor=pointer]:
+          - /url: plugins.php
+          - generic [ref=e79]: 
+          - generic [ref=e80]:
+            - text: Plugins
+            - generic [ref=e81]: "2"
+        - list [ref=e82]:
+          - listitem [ref=e83]:
+            - link "Installed Plugins" [ref=e84] [cursor=pointer]:
+              - /url: plugins.php
+          - listitem [ref=e85]:
+            - link "Add Plugin" [ref=e86] [cursor=pointer]:
+              - /url: plugin-install.php
+          - listitem [ref=e87]:
+            - link "Plugin File Editor" [ref=e88] [cursor=pointer]:
+              - /url: plugin-editor.php
+      - listitem [ref=e89]:
+        - link "Users" [ref=e90] [cursor=pointer]:
+          - /url: users.php
+          - generic [ref=e91]: 
+          - generic [ref=e92]: Users
+        - list [ref=e93]:
+          - listitem [ref=e94]:
+            - link "All Users" [ref=e95] [cursor=pointer]:
+              - /url: users.php
+          - listitem [ref=e96]:
+            - link "Add User" [ref=e97] [cursor=pointer]:
+              - /url: user-new.php
+          - listitem [ref=e98]:
+            - link "Profile" [ref=e99] [cursor=pointer]:
+              - /url: profile.php
+      - listitem [ref=e100]:
+        - link "Tools" [ref=e101] [cursor=pointer]:
+          - /url: tools.php
+          - generic [ref=e102]: 
+          - generic [ref=e103]: Tools
+        - list [ref=e104]:
+          - listitem [ref=e105]:
+            - link "Available Tools" [ref=e106] [cursor=pointer]:
+              - /url: tools.php
+          - listitem [ref=e107]:
+            - link "Import" [ref=e108] [cursor=pointer]:
+              - /url: import.php
+          - listitem [ref=e109]:
+            - link "Export" [ref=e110] [cursor=pointer]:
+              - /url: export.php
+          - listitem [ref=e111]:
+            - link "Site Health" [ref=e112] [cursor=pointer]:
+              - /url: site-health.php
+          - listitem [ref=e113]:
+            - link "Export Personal Data" [ref=e114] [cursor=pointer]:
+              - /url: export-personal-data.php
+          - listitem [ref=e115]:
+            - link "Erase Personal Data" [ref=e116] [cursor=pointer]:
+              - /url: erase-personal-data.php
+          - listitem [ref=e117]:
+            - link "Network Setup" [ref=e118] [cursor=pointer]:
+              - /url: network.php
+      - listitem [ref=e119]:
+        - link "Settings" [ref=e120] [cursor=pointer]:
+          - /url: options-general.php
+          - generic [ref=e121]: 
+          - generic [ref=e122]: Settings
+        - list [ref=e123]:
+          - listitem [ref=e124]:
+            - link "General" [ref=e125] [cursor=pointer]:
+              - /url: options-general.php
+          - listitem [ref=e126]:
+            - link "Connectors" [ref=e127] [cursor=pointer]:
+              - /url: options-connectors.php
+          - listitem [ref=e128]:
+            - link "Writing" [ref=e129] [cursor=pointer]:
+              - /url: options-writing.php
+          - listitem [ref=e130]:
+            - link "Reading" [ref=e131] [cursor=pointer]:
+              - /url: options-reading.php
+          - listitem [ref=e132]:
+            - link "Discussion" [ref=e133] [cursor=pointer]:
+              - /url: options-discussion.php
+          - listitem [ref=e134]:
+            - link "Media" [ref=e135] [cursor=pointer]:
+              - /url: options-media.php
+          - listitem [ref=e136]:
+            - link "Permalinks" [ref=e137] [cursor=pointer]:
+              - /url: options-permalink.php
+          - listitem [ref=e138]:
+            - link "Privacy" [ref=e139] [cursor=pointer]:
+              - /url: options-privacy.php
+      - listitem [ref=e140]
+      - listitem [ref=e142]:
+        - link "miniOrange API Authentication" [ref=e143] [cursor=pointer]:
+          - /url: admin.php?page=mo_api_authentication_settings
+          - generic [ref=e145]: miniOrange API Authentication
+      - listitem [ref=e146]:
+        - button "Collapse Main menu" [expanded] [ref=e147] [cursor=pointer]:
+          - generic [ref=e149]: Collapse Menu
+  - generic [ref=e150]:
+    - generic [ref=e151]:
+      - navigation "Toolbar":
+        - menu:
+          - group [ref=e152]:
+            - menuitem "About WordPress" [ref=e153] [cursor=pointer]:
+              - generic [ref=e155]: About WordPress
+          - group [ref=e156]:
+            - menuitem "Playwright practice site - Dev environme…" [ref=e157] [cursor=pointer]
+          - group [ref=e158]:
+            - menuitem "3 updates available" [ref=e159] [cursor=pointer]:
+              - generic [ref=e161]: "3"
+              - generic [ref=e162]: 3 updates available
+          - group [ref=e163]:
+            - menuitem "Ctrl+K Open command palette" [ref=e164] [cursor=pointer]:
+              - generic [ref=e166]:
+                - text: Ctrl+K
+                - generic [ref=e167]: Open command palette
+          - group [ref=e168]:
+            - menuitem "0 Comments in moderation" [ref=e169] [cursor=pointer]:
+              - generic [ref=e171]: "0"
+              - generic [ref=e172]: 0 Comments in moderation
+          - group [ref=e173]:
+            - menuitem "New" [ref=e174] [cursor=pointer]:
+              - generic [ref=e176]: New
+        - menu [ref=e177]:
+          - group [ref=e178]:
+            - menuitem "Howdy, Better Bytes Academy Admin" [ref=e179] [cursor=pointer]
+    - main [ref=e180]:
+      - generic [ref=e181]:
+        - generic [ref=e182]:
+          - button "Screen Options" [ref=e184] [cursor=pointer]
+          - button "Help" [ref=e186] [cursor=pointer]
+        - generic [ref=e187]:
+          - heading "Users" [level=1] [ref=e188]
+          - link "Add User" [ref=e189] [cursor=pointer]:
+            - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/user-new.php
+          - generic [ref=e190]:
+            - text: "Search results for:"
+            - strong [ref=e191]: K101_thuyhien_sub_1784738135584_1
+          - heading "Filter users list" [level=2] [ref=e192]
+          - list [ref=e193]:
+            - listitem [ref=e194]:
+              - link "All (759)" [ref=e195] [cursor=pointer]:
+                - /url: users.php
+              - text: "|"
+            - listitem [ref=e196]:
+              - link "Administrator (1)" [ref=e197] [cursor=pointer]:
+                - /url: users.php?role=administrator
+              - text: "|"
+            - listitem [ref=e198]:
+              - link "Editor (504)" [ref=e199] [cursor=pointer]:
+                - /url: users.php?role=editor
+              - text: "|"
+            - listitem [ref=e200]:
+              - link "Author (1)" [ref=e201] [cursor=pointer]:
+                - /url: users.php?role=author
+              - text: "|"
+            - listitem [ref=e202]:
+              - link "Subscriber (253)" [ref=e203] [cursor=pointer]:
+                - /url: users.php?role=subscriber
+          - generic [ref=e204]:
+            - paragraph [ref=e205]:
+              - generic [ref=e206]: "Search Users:"
+              - searchbox "Search Users:" [ref=e207]: K101_thuyhien_sub_1784738135584_1
+              - button "Search Users" [ref=e208] [cursor=pointer]
+            - generic [ref=e209]:
+              - generic [ref=e210]:
+                - generic [ref=e211]: Select bulk action
+                - combobox "Select bulk action" [ref=e212] [cursor=pointer]:
+                  - option "Bulk actions" [selected]
+                  - option "Delete"
+                  - option "Send password reset"
+                - button "Apply" [ref=e213] [cursor=pointer]
+              - generic [ref=e214]:
+                - generic [ref=e215]: Change role to…
+                - combobox "Change role to…" [ref=e216] [cursor=pointer]:
+                  - option "Change role to…" [selected]
+                  - option "Subscriber"
+                  - option "Contributor"
+                  - option "Author"
+                  - option "Editor"
+                  - option "Administrator"
+                  - option "— No role for this site —"
+                - button "Change" [ref=e217] [cursor=pointer]
+              - generic [ref=e219]: 1 item
+            - heading "Users list" [level=2] [ref=e220]
+            - table "Table ordered by Username. Ascending." [ref=e221]:
+              - caption [ref=e222]: Table ordered by Username. Ascending.
+              - rowgroup [ref=e223]:
+                - row "Select All Username Name Email Sort ascending. Role Posts" [ref=e224]:
+                  - cell "Select All" [ref=e225]:
+                    - checkbox "Select All" [ref=e226] [cursor=pointer]
+                    - generic [ref=e228]: Select All
+                  - columnheader "Username" [ref=e229]:
+                    - link "Username" [ref=e230] [cursor=pointer]:
+                      - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/users.php?s=K101_thuyhien_sub_1784738135584_1&action=-1&new_role&action2=-1&new_role2&orderby=login&order=desc
+                      - generic [ref=e231]: Username
+                  - columnheader "Name" [ref=e235]
+                  - columnheader "Email Sort ascending." [ref=e236]:
+                    - link "Email Sort ascending." [ref=e237] [cursor=pointer]:
+                      - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/users.php?s=K101_thuyhien_sub_1784738135584_1&action=-1&new_role&action2=-1&new_role2&orderby=email&order=asc
+                      - generic [ref=e238]: Email
+                      - generic [ref=e242]: Sort ascending.
+                  - columnheader "Role" [ref=e243]
+                  - columnheader "Posts" [ref=e244]
+              - rowgroup [ref=e245]:
+                - row "Select K101_thuyhien_sub_1784738135584_1 K101_thuyhien_sub_1784738135584_1 Edit | Delete | View posts by K101 Thuy Hien | Send password reset K101 Thuy Hien thuyhien_sub_1784738135584_1@gmail.com Subscriber 0" [ref=e246]:
+                  - rowheader "Select K101_thuyhien_sub_1784738135584_1" [ref=e247]:
+                    - checkbox "Select K101_thuyhien_sub_1784738135584_1" [ref=e248] [cursor=pointer]
+                    - generic [ref=e250]: Select K101_thuyhien_sub_1784738135584_1
+                  - cell "K101_thuyhien_sub_1784738135584_1 Edit | Delete | View posts by K101 Thuy Hien | Send password reset" [ref=e251]:
+                    - strong [ref=e252]:
+                      - link "K101_thuyhien_sub_1784738135584_1" [ref=e253] [cursor=pointer]:
+                        - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/user-edit.php?user_id=7288&wp_http_referer=%2Fwp-admin%2Fusers.php%3Fs%3DK101_thuyhien_sub_1784738135584_1%26action%3D-1%26new_role%26paged%3D1%26action2%3D-1%26new_role2
+                    - generic [ref=e254]:
+                      - generic [ref=e255]:
+                        - link "Edit" [ref=e256] [cursor=pointer]:
+                          - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/user-edit.php?user_id=7288&wp_http_referer=%2Fwp-admin%2Fusers.php%3Fs%3DK101_thuyhien_sub_1784738135584_1%26action%3D-1%26new_role%26paged%3D1%26action2%3D-1%26new_role2
+                        - text: "|"
+                      - generic [ref=e257]:
+                        - link "Delete" [ref=e258] [cursor=pointer]:
+                          - /url: users.php?action=delete&user=7288&_wpnonce=687313b799
+                        - text: "|"
+                      - generic [ref=e259]:
+                        - link "View posts by K101 Thuy Hien" [ref=e260] [cursor=pointer]:
+                          - /url: https://pw-practice-dev.playwrightvn.com/blog/author/k101_thuyhien_sub_1784738135584_1/
+                          - text: View
+                        - text: "|"
+                      - link "Send password reset" [ref=e262] [cursor=pointer]:
+                        - /url: users.php?action=resetpassword&users=7288&_wpnonce=687313b799
+                  - cell "K101 Thuy Hien" [ref=e263]
+                  - cell "thuyhien_sub_1784738135584_1@gmail.com" [ref=e264]:
+                    - link "thuyhien_sub_1784738135584_1@gmail.com" [ref=e265] [cursor=pointer]:
+                      - /url: mailto:thuyhien_sub_1784738135584_1@gmail.com
+                  - cell "Subscriber" [ref=e266]
+                  - cell "0" [ref=e267]
+              - rowgroup [ref=e268]:
+                - row "Select All Username Name Email Sort ascending. Role Posts" [ref=e269]:
+                  - cell "Select All" [ref=e270]:
+                    - checkbox "Select All" [ref=e271] [cursor=pointer]
+                    - generic [ref=e273]: Select All
+                  - columnheader "Username" [ref=e274]:
+                    - link "Username" [ref=e275] [cursor=pointer]:
+                      - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/users.php?s=K101_thuyhien_sub_1784738135584_1&action=-1&new_role&action2=-1&new_role2&orderby=login&order=desc
+                      - generic [ref=e276]: Username
+                  - columnheader "Name" [ref=e280]
+                  - columnheader "Email Sort ascending." [ref=e281]:
+                    - link "Email Sort ascending." [ref=e282] [cursor=pointer]:
+                      - /url: https://pw-practice-dev.playwrightvn.com/wp-admin/users.php?s=K101_thuyhien_sub_1784738135584_1&action=-1&new_role&action2=-1&new_role2&orderby=email&order=asc
+                      - generic [ref=e283]: Email
+                      - generic [ref=e287]: Sort ascending.
+                  - columnheader "Role" [ref=e288]
+                  - columnheader "Posts" [ref=e289]
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - generic [ref=e292]: Select bulk action
+                - combobox "Select bulk action" [ref=e293] [cursor=pointer]:
+                  - option "Bulk actions" [selected]
+                  - option "Delete"
+                  - option "Send password reset"
+                - button "Apply" [ref=e294] [cursor=pointer]
+              - generic [ref=e295]:
+                - generic [ref=e296]: Change role to…
+                - combobox "Change role to…" [ref=e297] [cursor=pointer]:
+                  - option "Change role to…" [selected]
+                  - option "Subscriber"
+                  - option "Contributor"
+                  - option "Author"
+                  - option "Editor"
+                  - option "Administrator"
+                  - option "— No role for this site —"
+                - button "Change" [ref=e298] [cursor=pointer]
+              - generic [ref=e300]: 1 item
+  - contentinfo [ref=e301]:
+    - paragraph [ref=e302]:
+      - generic [ref=e303]:
+        - text: Thank you for creating with
+        - link "WordPress" [ref=e304] [cursor=pointer]:
+          - /url: https://wordpress.org/
+        - text: .
+    - paragraph [ref=e305]: Version 7.0.2
+```
