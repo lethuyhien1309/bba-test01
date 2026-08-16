@@ -1,0 +1,18 @@
+a, Giải thích các lệnh sau:
+- git rebase main: 
++ là lệnh dùng để thay đổi cơ sở của nhánh hiện tại sang nhánh main. 
++ giúp lấy toàn bộ các commit mới nhất từ nhánh main cập nhật vào nhánh hiện tại, đồng thời đặt các commit của bạn lên trên cùng của lịch sử commit.
+
+- git merger feature/A: gộp toàn bộ thay đổi và commit từ nhánh feature/A vào nhánh hiện tại. 
+
+b. Giải thích các merge strategy:
+
+- fast-forward: là một chiến lược merge đơn giản, khi nhánh hiện tại không có commit mới so với nhánh được merge, git sẽ di chuyển con trỏ nhánh hiện tại đến commit mới nhất của nhánh được merge mà không tạo ra commit merge mới. 
+- three-way merge: là một chiến lược merge phức tạp hơn, được sử dụng khi cả hai nhánh có commit mới so với commit chung gần nhất. Git sẽ tạo ra một commit merge mới để kết hợp các thay đổi từ cả hai nhánh, giữ lại lịch sử commit của cả hai nhánh.
+
+Khi nào thì xảy ra fast-forward merge và three-way merge?
+- Fast-forward merge xảy ra khi:
++ Nhánh hiện tại không có commit mới so với nhánh được merge, nghĩa là nhánh hiện tại hoàn toàn nằm trong lịch sử commit của nhánh được merge. 
++ Trong trường hợp này, git chỉ cần di chuyển con trỏ nhánh hiện tại đến commit mới nhất của nhánh được merge mà không cần tạo ra commit merge mới.
+- Three-way merge xảy ra khi:
++ Cả hai nhánh có commit mới so với commit chung gần nhất. Git sẽ tạo ra một commit merge mới để kết hợp các thay đổi từ cả hai nhánh, giữ lại lịch sử commit của cả hai nhánh.
